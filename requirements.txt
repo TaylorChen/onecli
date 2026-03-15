@@ -1,0 +1,13 @@
+# Core CLI Engine
+typer[all]
+rich
+pydantic
+
+# Network & Parsing
+httpx
+beautifulsoup4
+feedparser
+
+# Auth & QR Code
+qrcode
+browser-cookie3

@@ -1,0 +1,6 @@
+typer[all]
+httpx
+rich
+qrcode
+browser-cookie3
+pydantic

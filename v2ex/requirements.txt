@@ -1,0 +1,5 @@
+typer[all]
+httpx
+rich
+pydantic
+beautifulsoup4

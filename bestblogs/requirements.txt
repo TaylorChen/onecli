@@ -1,0 +1,5 @@
+feedparser
+httpx
+rich
+typer[all]
+beautifulsoup4
