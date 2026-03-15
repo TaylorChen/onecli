@@ -24,8 +24,8 @@
 
 ### 1. 快速安装
 ```bash
-git clone https://github.com/your-username/OneCLI.git
-cd OneCLI
+git clone https://github.com/taylorchen/onecli.git
+cd onecli
 ./setup.sh
 ```
 
